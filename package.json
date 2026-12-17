@@ -1,0 +1,11 @@
+{
+  "name": "passwcag-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server for automated WCAG 2.2 AA, ADA, EU EAA & BFSG accessibility audits and copy-paste HTML/React/Shopify Liquid patches.",
+  "type": "module",
+  "main": "index.js",
+  "bin": { "passwcag-mcp": "./index.js" },
+  "scripts": { "start": "node index.js" },
+  "license": "MIT",
+  "homepage": "https://passwcag.com"
+}
